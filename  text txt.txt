@@ -1,0 +1,7 @@
+BOT_TOKEN=8552192340:AAE7nEQZ7iIgYMK4OX9ZvvTZqCurBj5BkCc
+MONGODB_URI=mongodb+srv://ajayddos01_db_user:tzJu9g40bRX3dHe8@ajayddos01.r3tfjkp.mongodb.net/?appName=ajayddos01
+DATABASE_NAME=ajayddos
+API_URL=https://your-api-domain.com
+API_KEY=your_api_key_here
+ADMIN_IDS=8794888361
+`
